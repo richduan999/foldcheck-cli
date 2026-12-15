@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fixed fixture</title>
+<style>
+  body { margin: 0; font-size: 16px; }
+  .hero { width: 100%; max-width: 1100px; min-height: 100svh; }
+  .panel { display: none; }
+  .menu:focus-within .panel { display: block; }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px; padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
+  .fine { font-size: 12px; }
+  .table { width: 100%; max-width: 900px; }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="menu"><a href="#">Menu</a><div class="panel">Item</div></div>
+    <p class="fine">Small but readable</p>
+    <div class="table">Wide table</div>
+  </div>
+  <div class="bar">Cookie bar</div>
+</body>
+</html>

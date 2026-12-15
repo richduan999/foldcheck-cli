@@ -1,0 +1,38 @@
+{
+  "name": "foldcheck",
+  "version": "1.2.0",
+  "description": "Zero-dependency Node.js CLI to audit websites across 13 simulated foldable device viewports (52 postures) and generate CSS/AI fix prompts.",
+  "type": "module",
+  "bin": {
+    "foldcheck": "./bin/foldcheck.mjs"
+  },
+  "exports": {
+    ".": "./bin/foldcheck.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node ./test/run-test.mjs"
+  },
+  "keywords": [
+    "foldable",
+    "iphone-duo",
+    "galaxy-z-fold",
+    "mate-xt",
+    "responsive",
+    "viewport",
+    "css",
+    "audit",
+    "qa",
+    "cli",
+    "ci"
+  ],
+  "homepage": "https://foldcheck.com/cli",
+  "license": "MIT"
+}
