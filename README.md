@@ -7,20 +7,21 @@ Want a visual 3D hinge simulator with side-by-side comparison? Try the free web 
 ## Quick Start
 
 ```bash
-# Audit a local build on iPhone Duo cover screen
-npx foldcheck ./dist/index.html
+# Run directly from GitHub without global install (Node 18+)
+npx --yes github:FoldCheck/foldcheck-cli ./dist/index.html
 
-# Audit all 4 postures (cover, inner, split, landscape) for a device
-npx foldcheck ./dist/index.html --device iphone-duo --all-states
+# Or clone locally
+git clone https://github.com/FoldCheck/foldcheck-cli.git
+node foldcheck-cli/bin/foldcheck.mjs ./dist/index.html --device iphone-duo --all-states
 
 # Audit all 13 foldable devices (52 simulated viewports) and fail CI on high-severity issues
-npx foldcheck ./dist/index.html --all-devices --fail-on high
+npx --yes github:FoldCheck/foldcheck-cli ./dist/index.html --all-devices --fail-on high
 
 # Generate a copy-paste AI fix prompt for Cursor / Claude Code / Copilot
-npx foldcheck ./dist/index.html --all-states --ai > FOLDCHECK_FIX_PROMPT.md
+npx --yes github:FoldCheck/foldcheck-cli ./dist/index.html --all-states --ai > FOLDCHECK_FIX_PROMPT.md
 
 # Generate a starter CSS repair sheet
-npx foldcheck ./dist/index.html --all-states --fix-css > foldcheck-patch.css
+npx --yes github:FoldCheck/foldcheck-cli ./dist/index.html --all-states --fix-css > foldcheck-patch.css
 ```
 
 ## What It Checks (12 Rules)
@@ -42,7 +43,7 @@ npx foldcheck ./dist/index.html --all-states --fix-css > foldcheck-patch.css
 
 | Device | CLI ID | Cover CSS | Unfolded Inner CSS | Split / Flex | Rotated 90° |
 |---|---|---|---|---|---|
-| Apple iPhone Duo | `iphone-duo` | `466×678` | `890×626` | `442×626` | `626×890` |
+| Apple iPhone Duo | `iphone-duo` | `382×580` | `951×585` | `385×571` | `669×867` |
 | Samsung Galaxy Z TriFold | `z-trifold` | `412×960` | `1080×792` | `537×792` | `792×1080` |
 | Samsung Galaxy Z Fold 8 | `z-fold-8` | `436×689` | `924×698` | `459×698` | `698×924` |
 | Samsung Galaxy Z Fold 7 | `z-fold-7` | `412×960` | `750×832` | `372×832` | `832×750` |
@@ -76,7 +77,10 @@ FoldCheck CLI evaluates **simulated CSS viewports** calculated from published ha
 ## Related Links
 
 - Interactive 3D Simulator: https://foldcheck.com/
-- Foldable Website Test: https://foldcheck.com/foldable-website-test
+- Foldable Website Test Guide: https://foldcheck.com/foldable-website-test
+- 12-Point Foldable QA Checklist: https://foldcheck.com/iphone-duo-website-checklist
+- Samsung Galaxy Z Fold 8 Simulator: https://foldcheck.com/galaxy-z-fold-8-simulator
+- Samsung Galaxy Z TriFold Simulator: https://foldcheck.com/galaxy-z-trifold-simulator
 - Adaptive CSS SDK (`< 6 KB`): https://foldcheck.com/sdk
 - CLI Documentation: https://foldcheck.com/cli
 

@@ -22,10 +22,10 @@ export const DEVICES = {
     id: 'iphone-duo',
     name: 'iPhone Duo',
     states: {
-      cover: { width: 466, height: 678, foldAxis: null },
-      inner: { width: 890, height: 626, foldAxis: 'vertical' },
-      split: { width: 442, height: 626, foldAxis: null },
-      landscape: { width: 626, height: 890, foldAxis: 'horizontal' }
+      cover: { width: 382, height: 580, foldAxis: null },
+      inner: { width: 951, height: 585, foldAxis: 'vertical' },
+      split: { width: 385, height: 571, foldAxis: null },
+      landscape: { width: 669, height: 867, foldAxis: 'horizontal' }
     }
   },
   'z-trifold': {
