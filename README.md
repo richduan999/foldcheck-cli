@@ -8,20 +8,20 @@ Want a visual 3D hinge simulator with side-by-side comparison? Try the free web 
 
 ```bash
 # Run directly from GitHub without global install (Node 18+)
-npx --yes github:FoldCheck/foldcheck-cli ./dist/index.html
+npx --yes github:richduan999/foldcheck-cli ./dist/index.html
 
 # Or clone locally
-git clone https://github.com/FoldCheck/foldcheck-cli.git
+git clone https://github.com/richduan999/foldcheck-cli.git
 node foldcheck-cli/bin/foldcheck.mjs ./dist/index.html --device iphone-duo --all-states
 
 # Audit all 13 foldable devices (52 simulated viewports) and fail CI on high-severity issues
-npx --yes github:FoldCheck/foldcheck-cli ./dist/index.html --all-devices --fail-on high
+npx --yes github:richduan999/foldcheck-cli ./dist/index.html --all-devices --fail-on high
 
 # Generate a copy-paste AI fix prompt for Cursor / Claude Code / Copilot
-npx --yes github:FoldCheck/foldcheck-cli ./dist/index.html --all-states --ai > FOLDCHECK_FIX_PROMPT.md
+npx --yes github:richduan999/foldcheck-cli ./dist/index.html --all-states --ai > FOLDCHECK_FIX_PROMPT.md
 
 # Generate a starter CSS repair sheet
-npx --yes github:FoldCheck/foldcheck-cli ./dist/index.html --all-states --fix-css > foldcheck-patch.css
+npx --yes github:richduan999/foldcheck-cli ./dist/index.html --all-states --fix-css > foldcheck-patch.css
 ```
 
 ## What It Checks (12 Rules)
