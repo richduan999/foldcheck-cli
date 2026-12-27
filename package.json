@@ -34,5 +34,13 @@
     "ci"
   ],
   "homepage": "https://foldcheck.com/cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/richduan999/foldcheck-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/richduan999/foldcheck-cli/issues"
+  },
+  "author": "Steve Duan <hello@foldcheck.com>",
   "license": "MIT"
 }
